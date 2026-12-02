@@ -29,6 +29,10 @@ A nearby later paragraph can clarify a useful detail if it belongs to the same m
 - **Appearance history.** A separate matched comparison passed 21/28 with a record of previous illustrations and 22/28 without one. Both variants could consult earlier prose. The three-pass method can use a character's earlier description even if that character has never been illustrated.
 - **Actor attribution.** Two additional blind tests caught the same type of briefing ambiguity that had allowed an image to assign a visible trait or action to the observer. The new prompts clearly assigned the trait or action to the right person. Those tests stopped at the prompt.
 
+## Estimate processing costs
+
+Narrative words drive the text estimate. The number of planned illustrations drives generation and visual review. At the historical production rates, a 7,500-word chapter with five illustrations costs about **USD 0.20** and a 75,000-word book with 50 costs **USD 1.98**. [Per-stage rates and density examples](COSTS.md)
+
 To regenerate the diagram, run this command from the repository root with Graphviz installed.
 
 ```sh

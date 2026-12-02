@@ -1,6 +1,6 @@
 # Book Illustrator
 
-[Pipeline and reading context](docs/PIPELINE.md) · [Browse the illustrated library](https://mateogon.github.io/illustrated-library/) · [Download the demo EPUBs](https://github.com/mateogon/illustrated-library/releases/tag/library-v1)
+[Pipeline and reading context](docs/PIPELINE.md) · [Cost estimates](docs/COSTS.md) · [Browse the illustrated library](https://mateogon.github.io/illustrated-library/) · [Download the demo EPUBs](https://github.com/mateogon/illustrated-library/releases/tag/library-v1)
 
 Book Illustrator adds scene illustrations to EPUBs at the point where the reader has enough context to see them. It keeps the reading text and existing assets, inserts each image at its paragraph anchor, and links the image to a short scene note and back to the passage. It exports a color edition and a grayscale BOOX edition.
 
@@ -60,6 +60,10 @@ python -B -m book_illustrator export \
 - **Export.** The packager verifies the audit receipts, retains the reading text and original resources, and validates both EPUBs before installing the pair. Model checks are fallible. Review the actual images and notes before distributing the edition.
 
 Command help is in English. The detection, drafting and Decisions prompts, the public palettes, and the visual review instructions keep their tested wording. Most editorial instructions are in Spanish. The blind image inventory prompt is in English. Existing JSON keys, status values and internal output filenames remain the same for interoperability. Drafting requests English titles and scene descriptions for English editions. Book text and existing notes retain their edition language.
+
+## Cost estimates
+
+Budget by narrative word count and planned illustrations. The historical production batch averaged one generated illustration per **1,507 words**, **5.8 virtual pages** or **23 paragraphs**. At the measured rates, a 75,000-word novel with 50 illustrations would cost about **USD 1.98** from text analysis through image audit. EPUB packaging runs locally. The guide includes chapter and book estimates, a density comparison, and a breakdown by pipeline stage. [Cost model and measured usage](docs/COSTS.md)
 
 ## Batch review and gap recovery
 
